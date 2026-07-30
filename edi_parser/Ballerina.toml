@@ -1,0 +1,15 @@
+[package]
+org = "nivea"
+name = "edi_parser"
+version = "0.1.0"
+distribution = "2201.13.4"
+title = "edi-parser"
+
+[build-options]
+sticky = true
+
+[[dependency]]
+org="ballerina"
+name="edi"
+version="1.6.0"
+repository="local"

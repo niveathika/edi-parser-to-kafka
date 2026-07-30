@@ -1,0 +1,3 @@
+- org: nivea
+  project: edi-parser-to-kafka
+  local: true
